@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 222 47% 11%;
+  --foreground: 210 40% 98%;
+  --card: 222 47% 14%;
+  --muted: 215 25% 27%;
+  --border: 215 20% 30%;
+  --accent: 160 84% 39%;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top, rgba(45, 212, 191, 0.16), transparent 24%),
+    radial-gradient(circle at right, rgba(56, 189, 248, 0.12), transparent 20%),
+    linear-gradient(180deg, #020617 0%, #0f172a 100%);
+  color: hsl(var(--foreground));
+  font-family: var(--font-body), sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+::selection {
+  background: rgba(45, 212, 191, 0.28);
+  color: #f8fafc;
+}
